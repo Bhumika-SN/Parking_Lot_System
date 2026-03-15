@@ -12,10 +12,11 @@ public class Main {
 
         lot.showCars();
 
-
-
         lot.removeCar("KA01AB1234");
 
         lot.showCars();
     }
+
+
+
 }
