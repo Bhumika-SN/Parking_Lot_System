@@ -15,6 +15,8 @@ public class Main {
         lot.removeCar("KA01AB1234");
 
         lot.showCars();
+
+
     }
 
 
